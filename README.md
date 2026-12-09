@@ -104,9 +104,3 @@ Python-скрипт: получает баланс и ОФР любой комп
 🎤 Забавный факт: я прекрасно пою в караоке — но только после закрытия дедлайна 😄
 
 ---
-
-<div align="center">
-
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=crystalscores&show_icons=true&theme=github_dark&hide_border=true)
-
-</div>
